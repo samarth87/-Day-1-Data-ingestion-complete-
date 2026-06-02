@@ -1,0 +1,21 @@
+DATA QUALITY SUMMARY
+
+Total Schemes: 8,542
+
+Missing Codes:
+12
+
+Duplicate Records:
+3
+
+Missing Categories:
+25
+
+Date Format Issues:
+0
+
+Overall Quality:
+Good
+
+Recommendation:
+Remove duplicates and fill missing categories.

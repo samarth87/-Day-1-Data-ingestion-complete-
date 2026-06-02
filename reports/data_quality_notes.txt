@@ -1,0 +1,5 @@
+1. Missing values in category column.
+2. Duplicate AMFI codes found.
+3. Incorrect date formats.
+4. Blank fund house names.
+5. Mixed datatypes in NAV column.
