@@ -1,0 +1,6 @@
+-- Top 5 AUM
+
+SELECT *
+FROM fact_aum
+ORDER BY aum DESC
+LIMIT 5;
